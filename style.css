@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5fbff;
+    margin: 0;
+}
+
+header{
+    background: #66b;
+    color:white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav{
+    background: #222;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section{
+    padding: 20px;
+    text-align: center;
+}
+
+.car{
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+    width: 80%;
+    text-align: center;
+}
+
+img{
+    display: block;
+    margin: 15px auto;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    width:300px;
+    border-radius: 10px;
+}
+
+.comment{
+  background: #eef7ff;
+  padding: 10px;
+  margin-top: 10px;
+}
